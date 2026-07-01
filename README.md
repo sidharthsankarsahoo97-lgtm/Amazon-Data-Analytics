@@ -118,6 +118,9 @@ pip install -r requirements.txt
 
 ---
 
+## Contributors
+* **sidharthsankarsahoo97-lgtm** ([https://github.com/sidharthsankarsahoo97-lgtm](https://github.com/sidharthsankarsahoo97-lgtm))
+
 ## 5. Execution Instructions
 
 Ensure your virtual environment is active before running these commands:
